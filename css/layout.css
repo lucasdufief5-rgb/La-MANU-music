@@ -1,0 +1,67 @@
+.app-wrapper {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to bottom, #000, #313131);
+}
+
+.app-top {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+    background: none;
+}
+
+.app-nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #313131;
+}
+
+.app-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: none;
+}
+
+.app-content .album {
+    display: flex;
+    background: none;
+}
+
+.app-content .album-infos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.app-content .tracklist {
+    background: none;
+}
+
+.app-content .track-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app-bottom {
+    display: flex;
+    background-color: #313131;
+}
+
+.app-bottom .current {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background: none;
+}
+
+.app-bottom .controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: none;
+}
